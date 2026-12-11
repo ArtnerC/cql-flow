@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796871856944,
+  "lastUpdate": 1796958257873,
   "repoUrl": "https://github.com/ArtnerC/cql-flow",
   "entries": {
     "Benchmark": [
@@ -60456,6 +60456,133 @@ window.BENCHMARK_DATA = {
             "unit": "iter/sec",
             "range": "stddev: 0.00011117309257839889",
             "extra": "mean: 1.598656450703918 msec\nrounds: 426"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "dependabot[bot]",
+            "username": "dependabot[bot]",
+            "email": "49699333+dependabot[bot]@users.noreply.github.com"
+          },
+          "committer": {
+            "name": "GitHub",
+            "username": "web-flow",
+            "email": "noreply@github.com"
+          },
+          "id": "949bbe1d65724924eb6b3e2422ddb3b843b1f29f",
+          "message": "ci(deps): bump actions/download-artifact from 4 to 5 (#8)\n\nBumps [actions/download-artifact](https://github.com/actions/download-artifact) from 4 to 5.\n- [Release notes](https://github.com/actions/download-artifact/releases)\n- [Commits](https://github.com/actions/download-artifact/compare/v4...v5)\n\n---\nupdated-dependencies:\n- dependency-name: actions/download-artifact\n  dependency-version: '5'\n  dependency-type: direct:production\n  update-type: version-update:semver-major\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+          "timestamp": "2025-08-29T19:24:28Z",
+          "url": "https://github.com/ArtnerC/cql-flow/commit/949bbe1d65724924eb6b3e2422ddb3b843b1f29f"
+        },
+        "date": 1796958255738,
+        "tool": "pytest",
+        "benches": [
+          {
+            "name": "tests/performance/test_benchmarks.py::TestConversionPerformance::test_simple_library_conversion_speed",
+            "value": 24382.22221618679,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000017624353340384037",
+            "extra": "mean: 41.0134888909397 usec\nrounds: 45"
+          },
+          {
+            "name": "tests/performance/test_benchmarks.py::TestConversionPerformance::test_complex_library_conversion_speed",
+            "value": 3371.0364588720518,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00032508947888330685",
+            "extra": "mean: 296.6446706229335 usec\nrounds: 3033"
+          },
+          {
+            "name": "tests/performance/test_benchmarks.py::TestConversionPerformance::test_batch_conversion_performance",
+            "value": 1934.525729359505,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0005913321768379464",
+            "extra": "mean: 516.9225639253123 usec\nrounds: 1447"
+          },
+          {
+            "name": "tests/performance/test_benchmarks.py::TestConversionPerformance::test_validation_performance_impact",
+            "value": 7481.132583675009,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000008406851667382946",
+            "extra": "mean: 133.66959999909037 usec\nrounds: 5"
+          },
+          {
+            "name": "tests/performance/test_benchmarks.py::TestConversionPerformance::test_type_inference_performance",
+            "value": 5645.637545816801,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000013591699516280438",
+            "extra": "mean: 177.12791370054586 usec\nrounds: 2978"
+          },
+          {
+            "name": "tests/performance/test_benchmarks.py::TestConversionPerformance::test_elm_generation_performance",
+            "value": 29199.366718179088,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000007847215142356006",
+            "extra": "mean: 34.247318089176744 usec\nrounds: 13732"
+          },
+          {
+            "name": "tests/performance/test_benchmarks.py::TestScalabilityBenchmarks::test_expression_scaling[10]",
+            "value": 12818.219786683452,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000011100010474867085",
+            "extra": "mean: 78.01395331346063 usec\nrounds: 6383"
+          },
+          {
+            "name": "tests/performance/test_benchmarks.py::TestScalabilityBenchmarks::test_expression_scaling[50]",
+            "value": 3600.4166019026143,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000021854750657431476",
+            "extra": "mean: 277.7456362887442 usec\nrounds: 2425"
+          },
+          {
+            "name": "tests/performance/test_benchmarks.py::TestScalabilityBenchmarks::test_expression_scaling[100]",
+            "value": 1906.4838385293478,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00003219028577210409",
+            "extra": "mean: 524.525820670683 usec\nrounds: 1461"
+          },
+          {
+            "name": "tests/performance/test_benchmarks.py::TestScalabilityBenchmarks::test_expression_scaling[200]",
+            "value": 974.7564913509793,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00003464179264047087",
+            "extra": "mean: 1.02589724600247 msec\nrounds: 813"
+          },
+          {
+            "name": "tests/performance/test_benchmarks.py::TestScalabilityBenchmarks::test_nesting_complexity_scaling[1]",
+            "value": 31956.309565482024,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00001030789081734559",
+            "extra": "mean: 31.29272477320602 usec\nrounds: 14112"
+          },
+          {
+            "name": "tests/performance/test_benchmarks.py::TestScalabilityBenchmarks::test_nesting_complexity_scaling[3]",
+            "value": 23210.398134739975,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000010383686015184779",
+            "extra": "mean: 43.08413816061424 usec\nrounds: 12319"
+          },
+          {
+            "name": "tests/performance/test_benchmarks.py::TestScalabilityBenchmarks::test_nesting_complexity_scaling[5]",
+            "value": 18713.77632758706,
+            "unit": "iter/sec",
+            "range": "stddev: 0.000010665385142384116",
+            "extra": "mean: 53.43656900108623 usec\nrounds: 10652"
+          },
+          {
+            "name": "tests/performance/test_benchmarks.py::TestScalabilityBenchmarks::test_nesting_complexity_scaling[8]",
+            "value": 13961.428367663388,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00023654919578537396",
+            "extra": "mean: 71.62590915956272 usec\nrounds: 9269"
+          },
+          {
+            "name": "tests/performance/test_benchmarks.py::TestScalabilityBenchmarks::test_concurrent_conversion_performance",
+            "value": 635.7305994258428,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0000919157709701206",
+            "extra": "mean: 1.5729933416814377 msec\nrounds: 559"
           }
         ]
       }
